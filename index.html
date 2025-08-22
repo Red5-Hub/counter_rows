@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contador de Hileras</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+</head>
+
+<body>
+
+    <div class="contador-container">
+
+        <!-- Switch sol/luna -->
+
+        <div class="tema-switch" id="temaSwitch">
+
+            <span id="iconoTema">🌙</span>
+
+        </div>
+
+        <h1 class="titulo">Contador de Hileras</h1>
+
+        
+
+        <!-- Contador editable (div en vez de input) -->
+
+        <div id="display" class="display-contador" contenteditable="true">0</div>
+
+        
+
+        <div class="botones-container">
+
+            <button class="boton boton-decrementar" id="decrementar">-</button>
+
+            <button class="boton boton-incrementar" id="incrementar">+</button>
+
+            <button class="boton boton-reset" id="reset">Reset</button>
+
+            <button class="boton boton-captura" id="captura">📸 Captura</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
